@@ -454,18 +454,6 @@ Les versions plus récentes de SSH ont automatiquement activé le protocole 2, m
 
 Ceci n'est pas une liste exhaustive de sécurisation de votre connexion ssh (il existe la gestion centralisée, les filtres...), mais c'est un bon début.
 
-## Pour vérification
-
-- Inclure dans votre fichier Word de remise, une capture d'une connexion ssh à partir du fichier de configuration qui permet de vous connecter à votre serveur distant sous le nom de website.
-
-```bash
-ssh website
-``` 
-
-Je dois pouvoir voir la commande et le résultat de connexion sur votre serveur.
-
-![Exemple de remise.](../images/exer4Remise.png)
-
 
 ## Références
 
@@ -473,4 +461,4 @@ Je dois pouvoir voir la commande et le résultat de connexion sur votre serveur.
 
 ---
 
-*Version 2026-11-15*
+*Version 2026-12-07*

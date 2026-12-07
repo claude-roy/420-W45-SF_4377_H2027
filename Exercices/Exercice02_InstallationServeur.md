@@ -151,7 +151,7 @@ Avec ces commandes, vous avez installé Docker, vous avez ajouté votre utilisat
 
 Vous devez relancer votre session  pour que votre utilisateur soit inclus dans le groupe docker.
 
-## Pour vérification
+## Vérification de l'installation
 
 Utilisez les commandes suivantes pour vérifier votre installation :
 
@@ -162,7 +162,6 @@ docker version
 docker compose version
 ```
 
-![Exemple de remise.](../images/exer2Remise.png)
 
 ## Compétences développées
 
@@ -189,4 +188,4 @@ Note : les compétences sont développées en partie.
 
 ---
 
-*Version 2026-11-10*
+*Version 2026-12-07*

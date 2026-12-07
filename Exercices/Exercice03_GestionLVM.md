@@ -120,20 +120,6 @@ sudo vgs >> FichierLVM.txt
 sudo lvs >> FichierLVM.txt
 ```  
 
-## Pour vérification
-
-Placez vos deux fichiers de vérifications dans un document compressé (zip) :  
-
-```bash
-# Pour le client.
-zip TracesClient.zip Fichier*.*
-
-# Pour le serveur. Vous devez installer zip sur le serveur.
-zip TracesServeur.zip Fichier*.*  
-``` 
-
-Remettre les deux documents compressés.  
-
 ## Compétences développées
 
 
@@ -156,4 +142,4 @@ Note : les compétences sont développées en partie.
 
 ---
 
-*Version 2026-11-10*
+*Version 2026-12-07*
